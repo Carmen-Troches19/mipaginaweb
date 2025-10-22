@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi página - Victoria López</title>
+  <meta name="description" content="Página estática de práctica para desplegar en Netlify — Victoria López." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Victoria López</h1>
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+        <h2>Hola — soy <span>Victoria</span></h2>
+        <p>Práctica de despliegue de una página estática en Netlify. Aquí muestro un pequeño portafolio y cómo contactarme.</p>
+        <a class="btn" href="#proyectos">Ver proyectos</a>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="about container">
+      <h3>Sobre mí</h3>
+      <p>Soy estudiante/tecnólogo en informática (ajusta según sea tu caso). Esta página es un ejercicio para aprender el flujo completo de publicación en hosting gratuito.</p>
+      <ul class="features">
+        <li>HTML y CSS</li>
+        <li>Diseño responsivo</li>
+        <li>Despliegue en Netlify</li>
+      </ul>
+    </section>
+
+    <section id="proyectos" class="projects container">
+      <h3>Proyectos (ejemplo)</h3>
+      <div class="project-grid">
+        <article class="card">
+          <h4>Proyecto 1</h4>
+          <p>Descripción corta del proyecto, tecnologías y objetivo.</p>
+          <a href="#" class="card-link" aria-label="Más sobre proyecto 1">Ver más</a>
+        </article>
+
+        <article class="card">
+          <h4>Proyecto 2</h4>
+          <p>Otra mini-descripción. Puedes añadir capturas en la carpeta /images y referenciarlas.</p>
+          <a href="#" class="card-link">Ver más</a>
+        </article>
+
+        <article class="card">
+          <h4>Proyecto 3</h4>
+          <p>Proyecto de ejemplo: base de datos, redes, página estática, etc.</p>
+          <a href="#" class="card-link">Ver más</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact container">
+      <h3>Contacto</h3>
+      <p>Envíame un correo a: <a href="mailto:victoria.lopez@example.com">victoria.lopez@example.com</a> (cambia por tu correo real).</p>
+
+      <form class="contact-form" onsubmit="alert('Formulario de ejemplo — reemplaza por un formulario real o elimina esta función.'); return false;">
+        <label>
+          Nombre
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          Correo
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Mensaje
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Victoria López — Sitio de práctica desplegado en Netlify.</p>
+      <p class="small">URL de ejemplo: <strong>mipagina-victorialopez.netlify.app</strong></p>
+    </div>
+  </footer>
+
+  <script>
+    // año automático
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // toggle menú responsivo simple
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
